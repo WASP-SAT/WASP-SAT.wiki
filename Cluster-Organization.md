@@ -12,4 +12,5 @@ and to invite possible research collaboration
 # Meetings
 
 We aim to have meetings every two weeks, but the meetings will be topic driven in the sense that
-we'll meet more or less often depending on the topics. 
+we'll meet more or less often depending on the topics. Head over to [Topics](https://github.com/WASP-SAT/WASP-SAT/wiki/Topics)
+to see the currently suggested topics and add more!
