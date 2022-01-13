@@ -11,4 +11,4 @@ Current program is as follows:
 | Feb 14th 13-14 | Matti | PropR: Property-Based Automatic Program Repair | Not yet available, will be up when public (and indexable 😅)|
 | Mar 14th 13-14 | Long Zhang | Chaos Engineering | |
 | Apr 11th 13-14 | TBD | TBD | |
-| May 9th  13-14 | TBD | TBD | |
+| May 9th  13-14 | Ricardo | TBD | |
