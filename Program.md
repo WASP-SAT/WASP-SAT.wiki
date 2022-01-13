@@ -9,7 +9,7 @@ Current program is as follows:
 ------------------------|----------------|---------|--------------|
 | Jan 13th 10-12 | Winter meeting | The cluster! | N/A|
 | Feb 14th 13-14 | Matti | PropR: Property-Based Automatic Program Repair | Not yet available, will be up when public (and indexable 😅)|
-| Mar 14th 13-14 | Long Zhang | Chaos Engineering | |
+| Mar 14th 13-14 | Long  | Chaos Engineering | |
 | Apr 11th 13-14 | Idriss | TBD | |
 | May 9th  13-14 | Ricardo | Pattern-based specification of control theoretical properties| |
 | June 13th  13-14 | Deepika |  Automated Mock Generation from Production data | |
