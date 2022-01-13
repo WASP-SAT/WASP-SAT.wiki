@@ -45,3 +45,7 @@ I'm currently working on a project that aims to bring more type information and 
 Alexandru Dura
 --------------
 My work focuses on declarative languages for program analysis. My current research project deals with extending Datalog (a logic programming language) with syntactic patterns and semantic predicates to enable the user to express an analysis using fragments of the object language glued together by first order logic. The new language is supported by a runtime that enables efficient evaluation of the analysis and is aiming for on par performance with state of the art bug checkers.
+
+Deepika Tiwari
+--------------
+I am a PhD student at KTH working on automated software testing. As part of my research, I monitor software applications in production in order to collect runtime information about some methods of interest. I then use this data to generate tests automatically. The objective is to improve software test quality. More on my [webpage](https://deee92.github.io/).
