@@ -12,5 +12,5 @@ and to invite possible research collaboration
 # Meetings
 We meet on the second Monday of every month! Head over to [Program](https://github.com/WASP-SAT/WASP-SAT/wiki/Program) for more details!
 
-#Retreat
+# Retreat
 We're planning to have a physical retreat in the coming months. Stay tuned!
