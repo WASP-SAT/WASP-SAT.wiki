@@ -13,5 +13,5 @@ Current program is as follows:
 | Apr 11th 13-14 | Idriss | TBD | |
 | May 9th  13-14 | Ricardo | Pattern-based specification of control theoretical properties| |
 | June 13th  13-14 | Deepika |  Automated Mock Generation from Production data | |
-| July 11th  13-14 | Khasayar | Sorald | |
+| July 11th  13-14 | Khasayar | Sorald | [on arXiv](https://arxiv.org/abs/2103.12033) |
 | August 8th  13-14 | Summer break? | TBD | |
