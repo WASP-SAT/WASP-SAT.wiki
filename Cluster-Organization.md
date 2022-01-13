@@ -10,7 +10,7 @@ and to invite possible research collaboration
 + A study/reading group for papers we love
 
 # Meetings
+We meet on the second Monday of every month! Head over to [Program](https://github.com/WASP-SAT/WASP-SAT/wiki/Program) for more details!
 
-We aim to have meetings every two weeks, but the meetings will be topic driven in the sense that
-we'll meet more or less often depending on the topics. Head over to [Topics](https://github.com/WASP-SAT/WASP-SAT/wiki/Topics)
-to see the currently suggested topics and add more!
+#Retreat
+We're planning to have a physical retreat in the coming months. Stay tuned!
