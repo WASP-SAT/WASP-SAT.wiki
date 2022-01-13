@@ -49,3 +49,7 @@ My work focuses on declarative languages for program analysis. My current resear
 Deepika Tiwari
 --------------
 I am a PhD student at KTH working on automated software testing. As part of my research, I monitor software applications in production in order to collect runtime information about some methods of interest. I then use this data to generate tests automatically. The objective is to improve software test quality, and generate tests for scenarios that are encountered in the field, but may have been missed during in-house testing. More on my [webpage](https://deee92.github.io/).
+
+Khashayar Etemadi
+--------------
+I am a PhD student at KTH working on automation of software development. My PhD project is focused on explaining program repair patches. We intend to use natural language, software visualization, program analysis, etc. to describe what a program patch does. This will help developers better understand and decide about software bots contributions. Currently, I am working on improving Github representation of diffs as a way of better describing the changes that are made by program patches.
