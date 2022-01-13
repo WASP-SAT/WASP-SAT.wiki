@@ -48,4 +48,4 @@ My work focuses on declarative languages for program analysis. My current resear
 
 Deepika Tiwari
 --------------
-I am a PhD student at KTH working on automated software testing. As part of my research, I monitor software applications in production in order to collect runtime information about some methods of interest. I then use this data to generate tests automatically. The objective is to improve software test quality. More on my [webpage](https://deee92.github.io/).
+I am a PhD student at KTH working on automated software testing. As part of my research, I monitor software applications in production in order to collect runtime information about some methods of interest. I then use this data to generate tests automatically. The objective is to improve software test quality, and generate tests for scenarios that are encountered in the field, but may have been missed during in-house testing. More on my [webpage](https://deee92.github.io/).
