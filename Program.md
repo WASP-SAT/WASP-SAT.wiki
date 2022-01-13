@@ -12,5 +12,6 @@ Current program is as follows:
 | Mar 14th 13-14 | Long Zhang | Chaos Engineering | |
 | Apr 11th 13-14 | TBD | TBD | |
 | May 9th  13-14 | Ricardo | Pattern-based specification of control theoretical properties| |
-| June 13th  13-14 | TBD | TBD | |
+| June 13th  13-14 | Deepika |  Automated Mock Generation from Production data | |
 | July 11th  13-14 | TBD | TBD | |
+| August 8th  13-14 | Summer break? | TBD | |
