@@ -53,3 +53,7 @@ I am a PhD student at KTH working on automated software testing. As part of my r
 Khashayar Etemadi
 --------------
 I am a PhD student at KTH working on automation of software development. My PhD project is focused on explaining program repair patches. We intend to use natural language, software visualization, program analysis, etc. to describe what a program patch does. This will help developers better understand and decide about software bots contributions. Currently, I am working on improving Github representation of diffs as a way of better describing the changes that are made by program patches.
+
+Ahmad Bashir Usman
+--------------
+New PhD student at link@ping, working on computer and network security. More specifically focusing on ensuring the trustworthiness of the entities can be established, we use techniques such as Attestation (determining that a remote entity is in a correct state), Authentication (ensuring the correct identity and origin of messages) as well as Assurance (using formal methods to ensure that strict security properties).
